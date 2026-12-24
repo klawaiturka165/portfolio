@@ -473,3 +473,10 @@ ul {
         width: 100%;
     }
 }
+.button {
+    border-radius: 999px;
+}
+
+.lang-switch {
+    border-radius: 999px;
+}
